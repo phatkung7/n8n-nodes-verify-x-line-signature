@@ -1,0 +1,19 @@
+{
+	"node": "LineVerify",
+	"nodeVersion": "1.0",
+	"codex": {
+		"categories": ["Communication", "Security"],
+		"resources": {
+			"credentialDocumentation": [
+				{
+					"url": "https://developers.line.biz/en/docs/messaging-api/"
+				}
+			],
+			"primaryDocumentation": [
+				{
+					"url": "https://developers.line.biz/en/docs/messaging-api/building-bot/"
+				}
+			]
+		}
+	}
+}
